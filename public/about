@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>O.I.D | About</title><link rel="stylesheet" href="/styles.css"><script defer src="/app.js"></script></head>
+<body>
+<header class="site-header"><a class="brand" href="/">O.I.D<span>.</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav"><a href="/">Home</a><a class="active" href="/about.html">About</a><a href="/contact.html">Contact</a><a class="nav-account" href="/login.html">Sign in</a><a class="button button-dark nav-cta" href="/register.html">Get started</a></nav></header>
+<main>
+<section class="page-hero container"><p class="eyebrow">ABOUT O.I.D</p><h1>Built on purpose.<br><span>Driven by possibility.</span></h1><p class="lead">We are here to make business feel more human, more focused, and more useful.</p></section>
+<section class="section container about-layout"><div><p class="eyebrow">OUR STORY</p><h2>Make the important<br>things matter.</h2></div><div class="prose"><p>O.I.D is a business brand shaped by a simple belief: meaningful progress comes from listening carefully, acting responsibly, and delivering work people can depend on.</p><p>Our approach is straightforward. We learn what you need, agree on a clear direction, and focus on delivering a thoughtful experience from start to finish.</p><p>This website is the starting point for the O.I.D story. As the business grows, this page can be updated with its services, team, milestones, and verified company information.</p></div></section>
+<section class="values"><div class="container"><p class="eyebrow">OUR PRINCIPLES</p><div class="values-row"><h3>Integrity</h3><p>Be honest, transparent, and accountable.</p></div><div class="values-row"><h3>Care</h3><p>Respect the people behind every project.</p></div><div class="values-row"><h3>Excellence</h3><p>Keep learning and improve the quality of the work.</p></div></div></section>
+</main>
+<footer class="footer container"><a class="brand" href="/">O.I.D<span>.</span></a><p>© <span data-year></span> O.I.D. All rights reserved.</p><div><a href="/">Home</a><a href="/contact.html">Contact</a><a href="/login.html">Account</a></div></footer>
+</body></html>
